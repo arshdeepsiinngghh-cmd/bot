@@ -3,7 +3,7 @@
   "bot-account": {
     "username": "NotGamerfleet",
     "password": "sear",
-    "type": "offline"
+    "type": "online"
   },
   "server": {
     "ip": "dungeonsmp67.aternos.me",
